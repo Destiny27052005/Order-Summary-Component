@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Bebas+Neue&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+*,
+::before,
+::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Blue-100: hsl(225, 100%, 94%);
+    --Blue-700: hsl(245, 75%, 52%);
+    --Blue-50: hsl(225, 100%, 98%);
+    --Gray-600: hsl(224, 23%, 55%);
+    --Blue-950: hsl(223, 47%, 23%);
+}
+
+body {
+    height: 100vh;
+    font-family: "Red Hat Display", sans-serif;
+    background-color: var(--Blue-100);
+    position: relative;
+}
+
+
+.container {
+    width: 90%;
+    background-color: #fff;
+    border-radius: 10px;
+    z-index: 1000;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 1rem;
+    font-weight: 900;
+}
+
+.sub {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.hero {
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.wrapped {
+    padding: 2rem;
+}
+
+p {
+    font-size: 16px;
+    color: var(--Gray-600);
+}
+
+.background {
+    width: 100%;
+    position: absolute;
+    z-index: -10;
+}
+
+.desktop {
+    display: none;
+}
+
+.wrap {
+    background-color: var(--Blue-50);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+    padding: 14px;
+    margin-bottom: 1rem;
+}
+
+.contained {
+    display: flex;
+}
+
+.music {
+    width: 40px;
+    height: 40px;
+    background-color: var(--Blue-100);
+    border-radius: 50%;
+}
+
+.contain {
+    margin-left: 10px;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+a {
+    transition: all 0.5s;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+button {
+    width: 100%;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.proceed {
+    font-size: 18px;
+    color: #fff;
+    background-color: var(--Blue-700);
+    box-shadow: -3px 8px 10px hsla(245, 75%, 52%, 0.358);
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    padding: 0.6rem 0;
+    margin-bottom: 2rem;
+    transition: all 0.5s;
+}
+
+.proceed:hover {
+    background-color: hsl(245, 90%, 65%);
+    box-shadow: -3px 8px 10px hsla(245, 90%, 65%, 0.358);
+}
+
+.cancel {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--Blue-950);
+    border: none;
+    background: transparent;
+}
+
+@media (min-width: 1024px) {
+    .mobile {
+        display: none;
+    }
+
+    .desktop {
+        display: block;
+    }
+
+    .container {
+        width: 320px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
